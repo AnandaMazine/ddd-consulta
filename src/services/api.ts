@@ -1,0 +1,18 @@
+import { DDDResponse } from "../types/DDDResponse";
+
+export async function buscarDDD(
+  ddd: string
+): Promise<DDDResponse> {
+  
+  const response = await fetch(
+    `https://brasilapi.com.br/api/ddd/v1/${ddd}`
+  );
+
+  if (!response.ok) {
+    throw new Error("DDD não encontrado");
+  }
+
+  const data: DDDResponse = await response.json();
+
+  return data;
+}
