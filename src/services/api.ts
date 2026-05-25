@@ -1,4 +1,4 @@
-import { DDDResponse } from "../types/DDDResponse";
+import { DDDResponse } from "../types/DDDResponses";
 
 export async function buscarDDD(
   ddd: string

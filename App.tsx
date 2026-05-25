@@ -15,7 +15,7 @@ import {
 } from "react-native";
 
 import { buscarDDD } from "./src/services/api";
-import { DDDResponse } from "./src/types/DDDResponse";
+import { DDDResponse } from "./src/types/DDDResponses";
 
 export default function App() {
 
@@ -213,7 +213,7 @@ const styles = StyleSheet.create({
 
   input: {
     backgroundColor: "#CBD5E1",
-    color: "#FFFFFF",
+    color: "#0F172A",
     borderWidth: 1,
     borderColor: "#334155",
     borderRadius: 14,
@@ -315,6 +315,15 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     borderWidth: 1,
     borderColor: "#a5a6a6ff"
+  },
+
+  bullet: {
+    width: 8,
+    height: 8,
+    borderRadius: 8,
+    backgroundColor: "#0F172A",
+    marginRight: 10,
+    marginTop: 6
   },
 
   cidade: {
