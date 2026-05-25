@@ -13,6 +13,7 @@ export async function buscarDDD(
   }
 
   const data: DDDResponse = await response.json();
+  data.cities = data.cities.sort((a, b) => a.localeCompare(b, "pt-BR", { sensitivity: "base" }));
 
   return data;
 }
